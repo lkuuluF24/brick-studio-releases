@@ -1,119 +1,135 @@
 # Brick Studio
 
-Éditeur 3D pour assembler des briques, créer ses propres modèles et en tirer une notice de
-montage et la liste des pièces à commander. Fonctionne sous Linux, Windows et macOS.
+**English** · [Français](README.fr.md) · [Español](README.es.md)
 
-**➜ [Télécharger la dernière version](https://github.com/lkuuluF24/brick-studio-releases/releases/latest)**
+A 3D editor to assemble bricks, design your own models, and get building instructions and
+the list of parts to order out of them. Runs on Linux, Windows and macOS, in English, French
+and Spanish.
 
-![Brick Studio : bibliothèque de pièces, scène 3D, plan de montage et inventaire](docs/editeur.png)
+**➜ [Download the latest version](https://github.com/lkuuluF24/brick-studio-releases/releases/latest)**
+
+![Brick Studio: parts library, 3D scene, building steps and inventory](docs/en/editor.png)
 
 ## Installation
 
-| Système | Fichier |
+| System | File |
 |---|---|
-| Linux | `…-linux-amd64.deb` (`sudo apt install ./Brick-Studio-….deb`) ou `…-linux-x86_64.AppImage` (rendre exécutable puis lancer) |
-| Windows | `…-win-x64.exe` (installeur) ou `…-win-x64.zip` (version portable) |
-| macOS | `…-mac-arm64.dmg` (Apple Silicon) ou `…-mac-x64.dmg` (Intel) |
+| Linux | `…-linux-amd64.deb` (`sudo apt install ./Brick-Studio-….deb`) or `…-linux-x86_64.AppImage` (make it executable, then run it) |
+| Windows | `…-win-x64.exe` (installer) or `…-win-x64.zip` (portable version) |
+| macOS | `…-mac-arm64.dmg` (Apple Silicon) or `…-mac-x64.dmg` (Intel) |
 
-Au premier lancement, l'application télécharge la bibliothèque de pièces 3D
-[LDraw](https://library.ldraw.org) (≈ 130 Mo, sans compte ni clé), une seule fois. Ensuite,
-elle fonctionne sans connexion.
+On first launch, the application downloads the [LDraw](https://library.ldraw.org) 3D parts
+library (≈ 130 MB, no account or key needed), only once. After that, it works offline.
 
-Les installeurs ne sont pas signés :
-- **Windows** : SmartScreen → « Informations complémentaires » → « Exécuter quand même ».
-- **macOS** : si l'application est dite « endommagée », lancer
-  `xattr -cr "/Applications/Brick Studio.app"` puis l'ouvrir.
+The installers are not signed:
+- **Windows**: SmartScreen → "More info" → "Run anyway".
+- **macOS**: if the application is reported as "damaged", run
+  `xattr -cr "/Applications/Brick Studio.app"`, then open it.
 
-## Fonctionnement
+## How it works
 
-L'écran a trois zones : la **bibliothèque** de pièces et la palette de couleurs à gauche, la
-**scène 3D** au centre, le **plan de montage** et l'**inventaire** à droite.
+The screen has three areas: the parts **library** and the color palette on the left, the
+**3D scene** in the middle, the **building steps** and the **inventory** on the right. The
+**Brick Studio ▾** menu, top left, holds New, Open, Save, the building instructions, full
+screen, the **language** (FR / EN / ES) and "About" (installed version, link to new
+versions).
 
-### Choisir et poser une pièce
+### Picking and placing a part
 
-- La bibliothèque contient plus de 20 000 pièces, rangées par familles : briques, plates,
-  tuiles, briques inclinées, Technic… Dans chaque famille, les pièces classiques sont triées
-  par taille (1×1, 1×2, 1×3…), puis viennent les variantes. Les pièces imprimées sont
-  masquées par défaut (case « imprimées »).
-- La recherche accepte un numéro de pièce (`3001`), un nom (`brick 2 x 4`) ou un mot-clé.
-- Choisissez une couleur dans la palette : « existantes » ne montre que les couleurs dans
-  lesquelles la pièce est réellement produite.
-- Cliquez sur une pièce : elle suit la souris, en transparence, calée sur les tenons.
-  Visez le **dessus** d'une pièce pour l'emboîter dessus, le **dessous** pour l'accrocher
-  en dessous, un **côté** pour la poser à côté. Clic = poser ; `R` = tourner de 90° ;
-  `Échap` ou clic droit = arrêter. Une pièce rouge ne peut pas être posée à cet endroit.
-- Faites glisser dans le vide pour tourner la vue, molette pour zoomer.
+- The library holds more than 20,000 parts, sorted into families: bricks, plates, tiles,
+  slopes, Technic… In each family, basic parts are sorted by size (1×1, 1×2, 1×3…), followed
+  by the variants. Printed parts are hidden by default ("printed" checkbox).
+- Search accepts a part number (`3001`), a name (`brick 2 x 4`) or a keyword.
+- Pick a color in the palette: "existing" only shows the colors the part is actually produced
+  in. The colors you use move to the front of the palette; when you open a model, its colors
+  are lined up from most to least used.
+- Click a part: it follows the mouse, see-through, snapped to the studs. Aim at the **top**
+  of a part to click it on top, at the **bottom** to attach it underneath, at a **side** to
+  put it next to it. Click = place (as many times as you like); `R` = rotate 90°; `Esc` or
+  right-click = stop. A red part cannot be placed there.
+- Or **drag** a part from the list onto the scene: it is placed when you release it
+  (released anywhere else, nothing is placed).
+- Drag in empty space to orbit the view, scroll to zoom.
 
-### Technic : axes, pins et trous
+### Technic: axles, pins and holes
 
-![Un axe traverse deux briques Technic, un engrenage à son bout ; un second axe porte un connecteur d'angle enfoncé à son extrémité](docs/technic.png)
+![An axle goes through two Technic bricks with a gear at its end; a second axle carries an angle connector pushed onto its tip](docs/en/technic.png)
 
-- Un **axe** ou un **pin** amené près d'un trou s'aligne et s'y enfonce ; une pièce à trou
-  (engrenage, poutre, connecteur, moyeu) amenée sur un axe s'y enfile. Un axe entre dans un
-  trou rond ou en croix, un pin seulement dans un trou rond.
-- Une fois emboîtée, la pièce **coulisse le long de l'axe** en suivant la souris, par pas d'un
-  demi-tenon. `R` la fait tourner autour de l'axe, `Maj+R` passe au trou suivant de la
-  pièce (connecteur à plusieurs trous, par exemple).
-- Les collisions sont calculées sur la forme réelle des pièces : un axe peut traverser un trou
-  ouvert des deux côtés (brique Technic, engrenage), mais il s'arrête au fond d'un trou fermé
-  (bout d'un connecteur, trou borgne). Les déplacements au clavier et les rotations qui
-  feraient entrer une pièce dans une autre sont refusés.
-- Une pièce posée tenue par un axe ou un pin (ici le connecteur rouge) peut ensuite **tourner
-  autour de cet axe**, affiché en orange : sélectionnez-la puis `R` / `Maj+R`, par pas de
-  22,5° (trou rond) ou 90° (axe dans un trou en croix).
+- An **axle** or a **pin** brought near a hole lines up and slides into it; a part with a
+  hole (gear, beam, connector, hub) brought onto an axle threads onto it. An axle fits a round
+  or cross-shaped hole, a pin only a round one.
+- Once engaged, the part **slides along the axle** following the mouse, half a stud at a
+  time. `R` rotates it around the axle, `Shift+R` switches to the part's next hole (on a
+  connector with several holes, for instance).
+- Collisions use the real shape of the parts: an axle can go through a hole that is open on
+  both sides (Technic brick, gear), but it stops at the bottom of a closed hole (end of a
+  connector, blind hole). Keyboard moves and rotations that would push a part into another
+  one are refused.
+- A placed part held by an axle or a pin (the red connector here) can then **rotate around
+  that axle**, shown in orange: select it, then `R` / `Shift+R`, in steps of 22.5° (round
+  hole) or 90° (axle in a cross hole).
 
-### Sélectionner, déplacer, grouper
+### Selecting, moving, grouping
 
-- Clic = sélectionner une pièce ; `Ctrl+clic` en ajoute ou en retire ; `Ctrl+A` = tout.
-- Glisser une pièce sélectionnée la déplace avec le reste de la sélection ; flèches du clavier
-  = décalage d'un tenon, `Page↑` / `Page↓` = une plaque plus haut / plus bas ; `D` =
-  dupliquer ; `Suppr` = supprimer.
-- `Ctrl+G` **groupe** la sélection : le groupe se sélectionne, se déplace et tourne d'un bloc.
-  `Ctrl+Maj+G` dégroupe.
-- `Ctrl+Z` / `Ctrl+Y` : annuler / rétablir.
+- Click = select a part; `Ctrl+click` adds or removes one; `Ctrl+A` = all.
+- Dragging a selected part moves it with the rest of the selection; arrow keys = nudge by one
+  stud, `Page↑` / `Page↓` = one plate up / down; `D` = duplicate; `Del` = delete.
+- `Ctrl+G` **groups** the selection: the group is selected, moved and rotated as one block.
+  `Ctrl+Shift+G` ungroups.
+- `Ctrl+Z` / `Ctrl+Y`: undo / redo.
 
-### Plan de montage et notice
+### Building steps and instructions
 
-![Une page de la notice : pièces de l'étape, nouvelles pièces entourées](docs/notice.png)
+![A page of the building instructions: parts of the step, new parts outlined](docs/en/instructions.png)
 
-- Chaque pièce posée appartient à l'**étape** en cours. Le panneau de droite liste les
-  étapes : « + Étape » en ajoute une, les flèches passent de l'une à l'autre, et vous pouvez
-  déplacer la sélection vers une autre étape.
-- Le bouton **Notice** produit la notice de montage : une couverture, puis une page par étape
-  avec l'encadré des pièces à ajouter (miniatures et quantités) et la vue du modèle où les
-  nouvelles pièces sont entourées, puis l'inventaire complet. **PDF / Imprimer** l'exporte.
+- Every placed part belongs to the current **step**. The right panel lists the steps:
+  "+ Step" adds one, the arrows go from one to the next, and you can move the selection to
+  another step.
+- **Re-splitting steps**: select parts, then "Selection → new next step" (`E` key): a step is
+  created right after the active step, the parts move into it and the following steps are
+  shifted. You stay on the active step, so you can keep going: ideal to rework a model split
+  into too few steps.
+- The **Instructions** button produces the building instructions: a cover, then one page per
+  step with a box listing the parts to add (thumbnails and quantities) and a view of the model
+  with the new parts outlined, then the full inventory. **PDF / Print** exports it.
 
-### Inventaire et commandes
+### Inventory and orders
 
-- L'inventaire compte les pièces par référence et par couleur, avec la référence d'élément
-  quand elle existe.
-- Exports : **CSV**, liste **Rebrickable** et **BrickLink XML**, à importer sur ces sites
-  pour retrouver ou commander les pièces.
+- The inventory counts parts by part number and color, with the element ID when there is one.
+- Exports: **CSV**, **Rebrickable** list and **BrickLink XML**, to import on those sites to
+  find or order the parts.
 
-### Fichiers
+### Files
 
-Les modèles s'enregistrent au format LDraw `.mpd`, lisible par les autres logiciels LDraw
-(LDCad, LeoCAD, Stud.io…). **Ouvrir** relit un `.mpd` ou un `.ldr`.
+Models are saved in the LDraw `.mpd` format, readable by other LDraw software (LDCad, LeoCAD,
+Stud.io…). The name given to the file becomes the model's name (instructions title, PDF
+name). **Open** reads back an `.mpd` or `.ldr` file.
 
-## Raccourcis
+Part and color names come from the LDraw and Rebrickable catalogs, which are in English: they
+stay in English whatever the application's language.
 
-| Touche | Action |
+## Shortcuts
+
+| Key | Action |
 |---|---|
-| `R` / `Maj+R` | tourner (90°, ou autour de l'axe Technic) / sens inverse, trou suivant |
-| `Échap`, clic droit | arrêter la pose, tout désélectionner |
-| `Ctrl+clic` | ajouter / retirer de la sélection |
-| `Ctrl+A` | tout sélectionner |
-| `M` | déplacer la sélection (elle suit la souris) |
-| flèches | décaler la sélection d'un tenon |
-| `Page↑` / `Page↓` | monter / descendre la sélection d'une plaque |
-| `D`, `Ctrl+D` | dupliquer la sélection |
-| `Suppr` | supprimer la sélection |
-| `Ctrl+G` / `Ctrl+Maj+G` | grouper / dégrouper |
-| `Ctrl+Z` / `Ctrl+Y` (ou `Ctrl+Maj+Z`) | annuler / rétablir |
+| `Ctrl+N` / `Ctrl+O` / `Ctrl+S` | new / open / save |
+| `R` / `Shift+R` | rotate (90°, or around the Technic axle) / reverse, next hole |
+| `Esc`, right-click | stop placing, deselect all |
+| `Ctrl+click` | add to / remove from the selection |
+| `Ctrl+A` | select all |
+| `M` | move the selection (it follows the mouse) |
+| arrows | nudge the selection by one stud |
+| `Page↑` / `Page↓` | raise / lower the selection by one plate |
+| `D`, `Ctrl+D` | duplicate the selection |
+| `Del` | delete the selection |
+| `E` | push the selection into a new next step |
+| `Ctrl+G` / `Ctrl+Shift+G` | group / ungroup |
+| `Ctrl+Z` / `Ctrl+Y` (or `Ctrl+Shift+Z`) | undo / redo |
+| `F11` | full screen |
 
-## Données
+## Data
 
-- Pièces 3D : bibliothèque [LDraw](https://library.ldraw.org) (CC BY 4.0).
-- Catégories, couleurs et références : [Rebrickable](https://rebrickable.com).
+- 3D parts: [LDraw](https://library.ldraw.org) library (CC BY 4.0).
+- Categories, colors and part numbers: [Rebrickable](https://rebrickable.com).
 
-Ce dépôt ne contient que les versions publiées de l'application.
+This repository only holds the published versions of the application.
