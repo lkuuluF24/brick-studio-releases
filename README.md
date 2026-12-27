@@ -46,7 +46,7 @@ L'écran a trois zones : la **bibliothèque** de pièces et la palette de couleu
 
 ### Technic : axes, pins et trous
 
-![Un axe traverse deux briques Technic ; un connecteur d'angle et un engrenage y sont enfilés](docs/technic.png)
+![Un axe traverse deux briques Technic, un engrenage à son bout ; un second axe porte un connecteur d'angle enfoncé à son extrémité](docs/technic.png)
 
 - Un **axe** ou un **pin** amené près d'un trou s'aligne et s'y enfonce ; une pièce à trou
   (engrenage, poutre, connecteur, moyeu) amenée sur un axe s'y enfile. Un axe entre dans un
@@ -54,7 +54,10 @@ L'écran a trois zones : la **bibliothèque** de pièces et la palette de couleu
 - Une fois emboîtée, la pièce **coulisse le long de l'axe** en suivant la souris, par pas d'un
   demi-tenon. `R` la fait tourner autour de l'axe, `Maj+R` passe au trou suivant de la
   pièce (connecteur à plusieurs trous, par exemple).
-- Les collisions sont calculées sur la forme réelle des pièces.
+- Les collisions sont calculées sur la forme réelle des pièces : un axe peut traverser un trou
+  ouvert des deux côtés (brique Technic, engrenage), mais il s'arrête au fond d'un trou fermé
+  (bout d'un connecteur, trou borgne). Les déplacements au clavier et les rotations qui
+  feraient entrer une pièce dans une autre sont refusés.
 - Une pièce posée tenue par un axe ou un pin (ici le connecteur rouge) peut ensuite **tourner
   autour de cet axe**, affiché en orange : sélectionnez-la puis `R` / `Maj+R`, par pas de
   22,5° (trou rond) ou 90° (axe dans un trou en croix).
