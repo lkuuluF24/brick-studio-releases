@@ -59,6 +59,18 @@ versions).
 - Or **drag** a part from the list onto the scene: it is placed when you release it
   (released anywhere else, nothing is placed).
 - Drag in empty space to orbit the view, scroll to zoom.
+- `F` tilts the part 90° forward (`Shift+F`: onto its side; twice: upside down). With nothing
+  being placed, `F` tilts the selection in place.
+
+### Working underneath: ground and flipped view
+
+- The ground is only a reference: it blocks nothing, so you can attach parts under the model,
+  even below height 0. Its grid grows with the model. Seen from below, it becomes almost
+  transparent.
+- **Flip** (top right of the scene) moves the camera under the model, upside down, as if you
+  turned it over in your hand; the parts do not move. Aim at the bottom of a part to attach a
+  part there. Click again to turn the view back upright.
+- **To ground** puts the model back on the ground: its lowest point goes back to height 0.
 
 ### Technic: axles, pins and holes
 
@@ -125,6 +137,9 @@ versions).
   step and the following ones; 📷 in the list brings the 3D view back to it.
 - **Sub-assembly**: tick it on consecutive steps, and the instructions draw them in a numbered
   box ("build this first") on the page of the step where the sub-assembly is attached.
+- **Turn model over**: tick it on a step, and the instructions show the "turn the model over"
+  icon on that page, then draw the model upside down from that step on (until the next ticked
+  step turns it back).
 
 ### Inventory and orders
 
@@ -150,6 +165,7 @@ stay in English whatever the application's language.
 |---|---|
 | `Ctrl+N` / `Ctrl+O` / `Ctrl+S` | new / open / save |
 | `R` / `Shift+R` | rotate (90°, or around the Technic axle) / reverse, next hole |
+| `F` / `Shift+F` | tilt 90° forward / onto its side |
 | `Esc`, right-click | stop placing, deselect all |
 | `Ctrl+click` | add to / remove from the selection |
 | `Shift`+drag | selection box |

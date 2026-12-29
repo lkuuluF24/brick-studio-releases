@@ -63,6 +63,18 @@ nouvelles versions).
 - Ou faites **glisser** une pièce de la liste jusqu'à la scène : elle est posée au
   relâchement (relâchée ailleurs, rien n'est posé).
 - Faites glisser dans le vide pour tourner la vue, molette pour zoomer.
+- `F` bascule la pièce de 90° vers l'avant (`Maj+F` : sur le côté ; deux fois : à l'envers).
+  Sans pose en cours, `F` bascule la sélection sur place.
+
+### Travailler dessous : sol et vue retournée
+
+- Le sol n'est qu'un repère : il ne bloque rien, on peut donc accrocher des pièces sous le
+  modèle, même en dessous de la hauteur 0. Sa grille s'agrandit avec le modèle. Vu d'en
+  dessous, il devient presque transparent.
+- **Retourner** (en haut à droite de la scène) fait passer la caméra sous le modèle, tête en
+  bas, comme si vous le retourniez dans la main ; les pièces ne bougent pas. Visez le dessous
+  d'une pièce pour y accrocher une pièce. Un second clic remet la vue à l'endroit.
+- **Au sol** repose le modèle au sol : son point le plus bas revient à la hauteur 0.
 
 ### Technic : axes, pins et trous
 
@@ -132,6 +144,9 @@ nouvelles versions).
 - **Sous-assemblage** : cochez-le sur des étapes qui se suivent, et la notice les dessine dans
   un encadré numéroté (« construis d'abord ceci ») sur la page de l'étape où le sous-ensemble
   est posé.
+- **Retourner le modèle** : cochez-le sur une étape, et la notice affiche sur sa page le
+  pictogramme « retourner le modèle », puis montre le modèle retourné à partir de cette étape
+  (jusqu'à la prochaine étape cochée, qui le remet à l'endroit).
 
 ### Inventaire et commandes
 
@@ -158,6 +173,7 @@ anglais : ils restent en anglais quelle que soit la langue de l'application.
 |---|---|
 | `Ctrl+N` / `Ctrl+O` / `Ctrl+S` | nouveau / ouvrir / enregistrer |
 | `R` / `Maj+R` | tourner (90°, ou autour de l'axe Technic) / sens inverse, trou suivant |
+| `F` / `Maj+F` | basculer de 90° vers l'avant / sur le côté |
 | `Échap`, clic droit | arrêter la pose, tout désélectionner |
 | `Ctrl+clic` | ajouter / retirer de la sélection |
 | `Maj`+glisser | cadre de sélection |

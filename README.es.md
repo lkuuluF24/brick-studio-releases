@@ -62,6 +62,18 @@ instalada, enlace a las nuevas versiones).
 - O **arrastra** una pieza de la lista hasta la escena: se coloca al soltarla (si la sueltas
   en otro sitio, no se coloca nada).
 - Arrastra en el vacío para girar la vista, rueda del ratón para el zoom.
+- `F` inclina la pieza 90° hacia delante (`Mayús+F`: de lado; dos veces: boca abajo). Sin
+  ninguna pieza colocándose, `F` inclina la selección en su sitio.
+
+### Trabajar por debajo: suelo y vista volteada
+
+- El suelo es solo una referencia: no bloquea nada, así que puedes enganchar piezas bajo el
+  modelo, incluso por debajo de la altura 0. Su cuadrícula crece con el modelo. Visto desde
+  abajo, se vuelve casi transparente.
+- **Voltear** (arriba a la derecha de la escena) pasa la cámara bajo el modelo, boca abajo,
+  como si le dieras la vuelta en la mano; las piezas no se mueven. Apunta a la parte inferior
+  de una pieza para enganchar otra. Un segundo clic devuelve la vista al derecho.
+- **Al suelo** vuelve a poner el modelo en el suelo: su punto más bajo vuelve a la altura 0.
 
 ### Technic: ejes, pines y agujeros
 
@@ -134,6 +146,9 @@ instalada, enlace a las nuevas versiones).
 - **Subensamblaje**: márcalo en pasos consecutivos y las instrucciones los dibujan en un
   recuadro numerado («construye primero esto») en la página del paso donde se coloca el
   subensamblaje.
+- **Voltear el modelo**: márcalo en un paso, y las instrucciones muestran en su página el
+  pictograma «voltea el modelo» y luego dibujan el modelo volteado a partir de ese paso (hasta
+  el siguiente paso marcado, que lo vuelve a poner al derecho).
 
 ### Inventario y pedidos
 
@@ -160,6 +175,7 @@ están en inglés: se quedan en inglés sea cual sea el idioma de la aplicación
 |---|---|
 | `Ctrl+N` / `Ctrl+O` / `Ctrl+S` | nuevo / abrir / guardar |
 | `R` / `Mayús+R` | girar (90°, o alrededor del eje Technic) / sentido inverso, siguiente agujero |
+| `F` / `Mayús+F` | inclinar 90° hacia delante / de lado |
 | `Esc`, clic derecho | dejar de colocar, deseleccionar todo |
 | `Ctrl+clic` | añadir a / quitar de la selección |
 | `Mayús`+arrastrar | recuadro de selección |
