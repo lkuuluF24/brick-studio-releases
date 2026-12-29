@@ -50,6 +50,15 @@ instalada, enlace a las nuevas versiones).
   **parte superior** de una pieza para encajarla encima, a la **inferior** para engancharla
   debajo, a un **lado** para ponerla al lado. Clic = colocar (tantas veces como quieras);
   `R` = girar 90°; `Esc` o clic derecho = parar. Una pieza roja no se puede colocar ahí.
+- La pieza encaja en las **espigas reales** de la pieza a la que apuntas, aunque esté girada
+  (sujeta por un eje), desplazada media espiga (placa «jumper») o tenga espigas en un lado:
+  la pieza nueva se tumba entonces sobre ellas, y `R` la gira alrededor de la espiga.
+- Un clic en la paleta **cambia el color** de la selección. El cuentagotas (a la izquierda de
+  «Color», tecla `I` o `Alt+clic` en una pieza) toma el color de una pieza.
+- ☆ junto a una pieza la añade a tus **favoritas**: «★ Favoritas» y «Recientes» están al
+  principio de la lista de familias.
+- **Sustituir** (o `Alt+clic` en la biblioteca) cambia las piezas seleccionadas por la próxima
+  pieza que elijas, sin moverlas.
 - O **arrastra** una pieza de la lista hasta la escena: se coloca al soltarla (si la sueltas
   en otro sitio, no se coloca nada).
 - Arrastra en el vacío para girar la vista, rueda del ratón para el zoom.
@@ -70,17 +79,39 @@ instalada, enlace a las nuevas versiones).
   teclado y los giros que meterían una pieza dentro de otra se rechazan.
 - Una pieza colocada sujeta por un eje o un pin (aquí el conector rojo) puede después **girar
   alrededor de ese eje**, mostrado en naranja: selecciónala y pulsa `R` / `Mayús+R`, en pasos
-  de 22,5° (agujero redondo) o 90° (eje en un agujero en cruz).
+  de 22,5° (agujero redondo) o 90° (eje en un agujero en cruz). O **arrastra el anillo
+  naranja**: la selección gira en directo, de 5° en 5° (1° con `Mayús`, 90° para un eje en un
+  agujero en cruz); al soltar se aplica, `Esc` cancela. Un anillo rojo indica una colisión.
+
+### Barras, clips y bisagras
+
+- Una **barra** (barra, asa de placa, antena…) llevada a un **clip** se engancha en él,
+  centrada, y luego se desliza por el clip; un clip llevado a una barra se encaja en ella.
+  Una barra también entra en una espiga hueca, en el tubo bajo una placa 1 × 2 o en la mano
+  de una minifigura.
+- **Bisagras**: el dedo simple de una bisagra de clic se aloja entre los dos dedos de la otra
+  mitad; las placas con bisagra clásicas encajan 2 dedos en 3.
+- Una pieza sujeta por una barra o una bisagra gira a su alrededor, como en un eje Technic
+  (`R` o el anillo naranja).
 
 ### Seleccionar, mover, agrupar
 
 - Clic = seleccionar una pieza; `Ctrl+clic` añade o quita una; `Ctrl+A` = todas.
+- `Mayús`+arrastrar en el vacío dibuja un **recuadro de selección** (`Ctrl` además: añade a la
+  selección). `C` o un doble clic selecciona **todo lo que está unido** a la selección (piezas
+  realmente encajadas, no solo colocadas una junto a otra).
+- `Ctrl+C` / `Ctrl+X` / `Ctrl+V`: copiar / cortar / pegar; las piezas pegadas conservan su
+  disposición y siguen al ratón.
+- **Espejo** (`S`): coloca una copia simétrica de la selección; `Mayús+S` la invierte en su
+  sitio. Las piezas que existen en versión izquierda y derecha (alas, pendientes) se cambian
+  por su pareja.
 - Arrastrar una pieza seleccionada la mueve con el resto de la selección; flechas del teclado
   = desplazar una espiga, `RePág` / `AvPág` = una placa más arriba / abajo; `D` = duplicar;
   `Supr` = eliminar.
 - `Ctrl+G` **agrupa** la selección: el grupo se selecciona, se mueve y gira como un bloque.
   `Ctrl+Mayús+G` desagrupa.
-- `Ctrl+Z` / `Ctrl+Y`: deshacer / rehacer.
+- `Ctrl+Z` / `Ctrl+Y`: deshacer / rehacer. El botón ▾ de al lado muestra el **historial** de
+  tus acciones: un clic en una de ellas vuelve a ese momento (y se puede volver hacia delante).
 
 ### Pasos de montaje e instrucciones
 
@@ -97,13 +128,22 @@ instalada, enlace a las nuevas versiones).
   página por paso con el recuadro de las piezas que añadir (miniaturas y cantidades) y la
   vista del modelo con las piezas nuevas resaltadas, y al final el inventario completo.
   **PDF / Imprimir** las exporta.
+- **📷 Ángulo** (herramientas del paso activo) guarda la vista 3D actual como ángulo de las
+  instrucciones para este paso y los siguientes; el 📷 de la lista devuelve la vista 3D a ese
+  ángulo.
+- **Subensamblaje**: márcalo en pasos consecutivos y las instrucciones los dibujan en un
+  recuadro numerado («construye primero esto») en la página del paso donde se coloca el
+  subensamblaje.
 
 ### Inventario y pedidos
 
 - El inventario cuenta las piezas por referencia y por color, con la referencia de elemento
   cuando existe.
 - Exportaciones: **CSV**, lista **Rebrickable** y **BrickLink XML**, para importarlas en esas
-  webs y encontrar o pedir las piezas.
+  webs y encontrar o pedir las piezas. **Copiar → BrickLink** copia la wanted list y abre la
+  página de importación de BrickLink: solo queda pegarla.
+- Las piezas o colores sin equivalencia en esas webs se marcan con ⚠ en el inventario (se
+  exportan con su número LDraw, a comprobar en la web).
 
 ### Archivos
 
@@ -122,6 +162,11 @@ están en inglés: se quedan en inglés sea cual sea el idioma de la aplicación
 | `R` / `Mayús+R` | girar (90°, o alrededor del eje Technic) / sentido inverso, siguiente agujero |
 | `Esc`, clic derecho | dejar de colocar, deseleccionar todo |
 | `Ctrl+clic` | añadir a / quitar de la selección |
+| `Mayús`+arrastrar | recuadro de selección |
+| `C`, doble clic | seleccionar todo lo que está unido |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | copiar / cortar / pegar |
+| `S` / `Mayús+S` | copia espejo / espejo en su sitio |
+| `I`, `Alt+clic` | cuentagotas (tomar el color de una pieza) |
 | `Ctrl+A` | seleccionar todo |
 | `M` | mover la selección (sigue al ratón) |
 | flechas | desplazar la selección una espiga |

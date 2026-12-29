@@ -47,6 +47,15 @@ versions).
   of a part to click it on top, at the **bottom** to attach it underneath, at a **side** to
   put it next to it. Click = place (as many times as you like); `R` = rotate 90°; `Esc` or
   right-click = stop. A red part cannot be placed there.
+- The part clicks onto the **real studs** of the part you aim at, even when that part is
+  turned (held by an axle), offset by half a stud (jumper plate) or has studs on its side:
+  the new part then lies on them, and `R` turns it around the stud.
+- Click the palette to **recolor** the selection. The eyedropper (left of "Color", `I` key or
+  `Alt+click` on a part) picks up a part's color.
+- ☆ next to a part adds it to your **favorites**: "★ Favorites" and "Recent" are at the top of
+  the family list.
+- **Replace** (or `Alt+click` in the library) swaps the selected parts for the next part you
+  pick, without moving them.
 - Or **drag** a part from the list onto the scene: it is placed when you release it
   (released anywhere else, nothing is placed).
 - Drag in empty space to orbit the view, scroll to zoom.
@@ -67,16 +76,36 @@ versions).
   one are refused.
 - A placed part held by an axle or a pin (the red connector here) can then **rotate around
   that axle**, shown in orange: select it, then `R` / `Shift+R`, in steps of 22.5° (round
-  hole) or 90° (axle in a cross hole).
+  hole) or 90° (axle in a cross hole). Or **drag the orange ring**: the selection rotates live,
+  5° at a time (1° with `Shift`, 90° for an axle in a cross hole); release to apply, `Esc` to
+  cancel. A red ring means a collision.
+
+### Bars, clips and hinges
+
+- A **bar** (bar, plate handle, antenna…) brought onto a **clip** clicks into it, centered,
+  then slides through the clip; a clip brought onto a bar snaps onto it. A bar also fits a
+  hollow stud, the tube under a 1 × 2 plate, or a minifigure hand.
+- **Hinges**: the single finger of a click hinge fits between the two fingers of the other
+  half; classic hinge plates fit 2 fingers into 3.
+- A part held by a bar or a hinge rotates around it, like on a Technic axle (`R` or the
+  orange ring).
 
 ### Selecting, moving, grouping
 
 - Click = select a part; `Ctrl+click` adds or removes one; `Ctrl+A` = all.
+- `Shift`+drag in empty space draws a **selection box** (`Ctrl` as well: adds to the
+  selection). `C` or a double-click selects **everything connected** to the selection (parts
+  that are really attached, not just touching).
+- `Ctrl+C` / `Ctrl+X` / `Ctrl+V`: copy / cut / paste; the pasted parts keep their layout and
+  follow the mouse.
+- **Mirror** (`S`): places a mirrored copy of the selection; `Shift+S` flips it in place. Parts
+  that come in left and right versions (wings, slopes) are swapped for their counterpart.
 - Dragging a selected part moves it with the rest of the selection; arrow keys = nudge by one
   stud, `Page↑` / `Page↓` = one plate up / down; `D` = duplicate; `Del` = delete.
 - `Ctrl+G` **groups** the selection: the group is selected, moved and rotated as one block.
   `Ctrl+Shift+G` ungroups.
-- `Ctrl+Z` / `Ctrl+Y`: undo / redo.
+- `Ctrl+Z` / `Ctrl+Y`: undo / redo. The ▾ button next to them lists the **history** of your
+  actions: click one to go back to that point (and forward again).
 
 ### Building steps and instructions
 
@@ -92,12 +121,19 @@ versions).
 - The **Instructions** button produces the building instructions: a cover, then one page per
   step with a box listing the parts to add (thumbnails and quantities) and a view of the model
   with the new parts outlined, then the full inventory. **PDF / Print** exports it.
+- **📷 Angle** (active step tools) keeps the current 3D view as the instructions angle for this
+  step and the following ones; 📷 in the list brings the 3D view back to it.
+- **Sub-assembly**: tick it on consecutive steps, and the instructions draw them in a numbered
+  box ("build this first") on the page of the step where the sub-assembly is attached.
 
 ### Inventory and orders
 
 - The inventory counts parts by part number and color, with the element ID when there is one.
 - Exports: **CSV**, **Rebrickable** list and **BrickLink XML**, to import on those sites to
-  find or order the parts.
+  find or order the parts. **Copy → BrickLink** copies the wanted list and opens BrickLink's
+  upload page: just paste it.
+- Parts or colors with no match on those sites are marked ⚠ in the inventory (they are
+  exported under their LDraw number, to check on the site).
 
 ### Files
 
@@ -116,6 +152,11 @@ stay in English whatever the application's language.
 | `R` / `Shift+R` | rotate (90°, or around the Technic axle) / reverse, next hole |
 | `Esc`, right-click | stop placing, deselect all |
 | `Ctrl+click` | add to / remove from the selection |
+| `Shift`+drag | selection box |
+| `C`, double-click | select everything connected |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | copy / cut / paste |
+| `S` / `Shift+S` | mirrored copy / mirror in place |
+| `I`, `Alt+click` | eyedropper (pick up a part's color) |
 | `Ctrl+A` | select all |
 | `M` | move the selection (it follows the mouse) |
 | arrows | nudge the selection by one stud |

@@ -51,6 +51,15 @@ nouvelles versions).
   en dessous, un **côté** pour la poser à côté. Clic = poser (autant de fois que voulu) ;
   `R` = tourner de 90° ; `Échap` ou clic droit = arrêter. Une pièce rouge ne peut pas être
   posée à cet endroit.
+- La pièce s'emboîte sur les **vrais tenons** de la pièce visée, même quand celle-ci est
+  tournée (tenue par un axe), décalée d'un demi-tenon (plate « jumper ») ou a des tenons sur
+  le côté : la nouvelle pièce se couche alors dessus, et `R` la fait tourner autour du tenon.
+- Un clic sur la palette **recolore** la sélection. La pipette (à gauche de « Couleur »,
+  touche `I` ou `Alt+clic` sur une pièce) reprend la couleur d'une pièce.
+- ☆ à côté d'une pièce l'ajoute à vos **favoris** : « ★ Favoris » et « Récentes » sont en
+  tête de la liste des familles.
+- **Remplacer** (ou `Alt+clic` dans la bibliothèque) remplace les pièces sélectionnées par la
+  prochaine pièce choisie, sans les déplacer.
 - Ou faites **glisser** une pièce de la liste jusqu'à la scène : elle est posée au
   relâchement (relâchée ailleurs, rien n'est posé).
 - Faites glisser dans le vide pour tourner la vue, molette pour zoomer.
@@ -71,17 +80,38 @@ nouvelles versions).
   feraient entrer une pièce dans une autre sont refusés.
 - Une pièce posée tenue par un axe ou un pin (ici le connecteur rouge) peut ensuite **tourner
   autour de cet axe**, affiché en orange : sélectionnez-la puis `R` / `Maj+R`, par pas de
-  22,5° (trou rond) ou 90° (axe dans un trou en croix).
+  22,5° (trou rond) ou 90° (axe dans un trou en croix). Ou **faites glisser l'anneau orange** :
+  la sélection tourne en direct, par pas de 5° (1° avec `Maj`, 90° pour un axe dans un trou en
+  croix) ; relâcher valide, `Échap` annule. Un anneau rouge signale une collision.
+
+### Barres, clips et charnières
+
+- Une **barre** (barre, poignée de plaque, antenne…) amenée sur un **clip** s'y prend, centrée,
+  puis coulisse dans le clip ; un clip amené sur une barre s'y enfile. Une barre entre aussi
+  dans un tenon creux, dans le tube sous une plate 1 × 2 ou dans une main de figurine.
+- **Charnières** : le doigt simple d'une charnière à clic se loge entre les deux doigts de
+  l'autre moitié ; les plaques à charnière classiques s'assemblent 2 doigts dans 3.
+- Une pièce tenue par une barre ou une charnière tourne autour, comme sur un axe Technic
+  (`R` ou l'anneau orange).
 
 ### Sélectionner, déplacer, grouper
 
 - Clic = sélectionner une pièce ; `Ctrl+clic` en ajoute ou en retire ; `Ctrl+A` = tout.
+- `Maj`+glisser dans le vide trace un **cadre de sélection** (`Ctrl` en plus : ajoute à la
+  sélection). `C` ou un double-clic sélectionne **tout ce qui est relié** à la sélection
+  (pièces réellement emboîtées, pas seulement posées côte à côte).
+- `Ctrl+C` / `Ctrl+X` / `Ctrl+V` : copier / couper / coller ; les pièces collées gardent leur
+  disposition et suivent la souris.
+- **Miroir** (`S`) : pose une copie symétrique de la sélection ; `Maj+S` la retourne sur place.
+  Les pièces qui existent en version gauche et droite (ailes, pentes) sont remplacées par leur
+  pendant.
 - Glisser une pièce sélectionnée la déplace avec le reste de la sélection ; flèches du clavier
   = décalage d'un tenon, `Page↑` / `Page↓` = une plaque plus haut / plus bas ; `D` =
   dupliquer ; `Suppr` = supprimer.
 - `Ctrl+G` **groupe** la sélection : le groupe se sélectionne, se déplace et tourne d'un bloc.
   `Ctrl+Maj+G` dégroupe.
-- `Ctrl+Z` / `Ctrl+Y` : annuler / rétablir.
+- `Ctrl+Z` / `Ctrl+Y` : annuler / rétablir. Le bouton ▾ à côté liste l'**historique** de vos
+  actions : un clic sur l'une d'elles revient à ce moment (et on peut revenir en avant).
 
 ### Plan de montage et notice
 
@@ -97,13 +127,21 @@ nouvelles versions).
 - Le bouton **Notice** produit la notice de montage : une couverture, puis une page par étape
   avec l'encadré des pièces à ajouter (miniatures et quantités) et la vue du modèle où les
   nouvelles pièces sont entourées, puis l'inventaire complet. **PDF / Imprimer** l'exporte.
+- **📷 Angle** (outils de l'étape active) garde la vue 3D actuelle comme angle de la notice pour
+  cette étape et les suivantes ; le 📷 de la liste ramène la vue 3D à cet angle.
+- **Sous-assemblage** : cochez-le sur des étapes qui se suivent, et la notice les dessine dans
+  un encadré numéroté (« construis d'abord ceci ») sur la page de l'étape où le sous-ensemble
+  est posé.
 
 ### Inventaire et commandes
 
 - L'inventaire compte les pièces par référence et par couleur, avec la référence d'élément
   quand elle existe.
 - Exports : **CSV**, liste **Rebrickable** et **BrickLink XML**, à importer sur ces sites
-  pour retrouver ou commander les pièces.
+  pour retrouver ou commander les pièces. **Copier → BrickLink** copie la wanted list et ouvre
+  la page d'import de BrickLink : il ne reste qu'à coller.
+- Les pièces ou couleurs sans correspondance sur ces sites sont marquées ⚠ dans l'inventaire
+  (elles sont exportées sous leur numéro LDraw, à vérifier sur le site).
 
 ### Fichiers
 
@@ -122,6 +160,11 @@ anglais : ils restent en anglais quelle que soit la langue de l'application.
 | `R` / `Maj+R` | tourner (90°, ou autour de l'axe Technic) / sens inverse, trou suivant |
 | `Échap`, clic droit | arrêter la pose, tout désélectionner |
 | `Ctrl+clic` | ajouter / retirer de la sélection |
+| `Maj`+glisser | cadre de sélection |
+| `C`, double-clic | sélectionner tout ce qui est relié |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | copier / couper / coller |
+| `S` / `Maj+S` | copie miroir / miroir sur place |
+| `I`, `Alt+clic` | pipette (reprendre la couleur d'une pièce) |
 | `Ctrl+A` | tout sélectionner |
 | `M` | déplacer la sélection (elle suit la souris) |
 | flèches | décaler la sélection d'un tenon |
