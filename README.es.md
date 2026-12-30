@@ -94,6 +94,12 @@ instalada, enlace a las nuevas versiones).
   de 22,5° (agujero redondo) o 90° (eje en un agujero en cruz). O **arrastra el anillo
   naranja**: la selección gira en directo, de 5° en 5° (1° con `Mayús`, 90° para un eje en un
   agujero en cruz); al soltar se aplica, `Esc` cancela. Un anillo rojo indica una colisión.
+- **Los engranajes se arrastran**: girar una pieza alrededor de su eje hace girar los
+  engranajes rectos cuyos dientes engranan con los suyos, en sentido contrario y según la
+  relación de dientes, junto con su grupo o las piezas caladas en el mismo eje en cruz, en
+  cadena. Si un engranaje arrastrado está sujeto por el resto del modelo (eje calado en una
+  viga…), el giro se rechaza. Los engranajes cuyo agujero en cruz está dibujado en cuatro
+  cuartos (16 dientes) ya se insertan en los ejes.
 
 ### Barras, clips y bisagras
 

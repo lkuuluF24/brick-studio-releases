@@ -95,6 +95,12 @@ nouvelles versions).
   22,5° (trou rond) ou 90° (axe dans un trou en croix). Ou **faites glisser l'anneau orange** :
   la sélection tourne en direct, par pas de 5° (1° avec `Maj`, 90° pour un axe dans un trou en
   croix) ; relâcher valide, `Échap` annule. Un anneau rouge signale une collision.
+- **Les engrenages s'entraînent** : tourner une pièce autour de son axe fait tourner les
+  engrenages droits dont les dents sont en prise avec les siens, en sens inverse et dans le
+  rapport des dents, avec leur groupe ou les pièces calées sur le même axe en croix, de proche
+  en proche. Si un engrenage entraîné est tenu par le reste du modèle (axe calé dans une
+  poutre…), la rotation est refusée. Les engrenages dont le trou en croix est dessiné en quatre
+  quarts (16 dents) s'enfilent désormais sur les axes.
 
 ### Barres, clips et charnières
 

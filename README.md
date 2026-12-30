@@ -91,6 +91,11 @@ versions).
   hole) or 90° (axle in a cross hole). Or **drag the orange ring**: the selection rotates live,
   5° at a time (1° with `Shift`, 90° for an axle in a cross hole); release to apply, `Esc` to
   cancel. A red ring means a collision.
+- **Gears turn together**: rotating a part around its axle also turns the spur gears whose
+  teeth mesh with its own, in the opposite direction and by the tooth ratio, with their group
+  or the parts locked on the same cross axle, down the whole gear train. If a driven gear is
+  held by the rest of the model (axle locked in a beam…), the rotation is refused. Gears now
+  slide onto axles even when their cross hole is drawn in four quarters (16-tooth gear).
 
 ### Bars, clips and hinges
 
