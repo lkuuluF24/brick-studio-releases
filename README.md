@@ -21,6 +21,11 @@ and Spanish.
 On first launch, the application downloads the [LDraw](https://library.ldraw.org) 3D parts
 library (≈ 130 MB, no account or key needed), only once. After that, it works offline.
 
+**Updates** (from version 0.1.9): at startup the application checks for a newer release and
+shows a notice; **About** shows the status and an update button. With the Windows installer
+and the Linux AppImage, the new version is downloaded and installed on restart; on macOS,
+with the `.deb` package or the zip, the button opens the download page.
+
 The installers are not signed:
 - **Windows**: SmartScreen → "More info" → "Run anyway".
 - **macOS**: if the application is reported as "damaged", run

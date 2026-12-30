@@ -22,6 +22,11 @@ En el primer inicio, la aplicación descarga la biblioteca de piezas 3D
 [LDraw](https://library.ldraw.org) (≈ 130 MB, sin cuenta ni clave), una sola vez. Después
 funciona sin conexión.
 
+**Actualizaciones** (desde la versión 0.1.9): al iniciar, la aplicación comprueba si hay una
+versión más reciente y lo avisa; **Acerca de** muestra el estado y un botón de actualización.
+Con el instalador de Windows y la AppImage de Linux, la nueva versión se descarga y se instala
+al reiniciar; en macOS, con el paquete `.deb` o el zip, el botón abre la página de descarga.
+
 Los instaladores no están firmados:
 - **Windows**: SmartScreen → «Más información» → «Ejecutar de todas formas».
 - **macOS**: si la aplicación aparece como «dañada», ejecuta
